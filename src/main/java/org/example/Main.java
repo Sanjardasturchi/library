@@ -11,6 +11,7 @@ public class Main {
     private static Scanner scanner = new Scanner(System.in);
 
     public static void main(String[] args) {
+
         while (true) {
             System.out.println("\nМеню:");
             System.out.println("1. Добавить книгу");
